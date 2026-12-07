@@ -45,7 +45,7 @@ The assistant is constrained by a system prompt to give short, accurate, courteo
 
 ```
 AI_airline_assistant/
-├── airline_assistant.ipynb   # Main notebook with all the code
+├── AI_airline_assitant.ipynb # Main notebook with all the code
 ├── .env                      # Your OpenAI API key (not committed)
 └── README.md
 ```
@@ -81,7 +81,7 @@ OPENAI_API_KEY=sk-proj-...
 
 **5. Run the notebook**
 
-Open `airline_assistant.ipynb` in VS Code or Jupyter and run all cells. Gradio will launch a local URL in the output.
+Open `AI_airline_assitant.ipynb` in VS Code or Jupyter and run all cells. Gradio will launch a local URL in the output.
 
 ---
 
@@ -110,4 +110,4 @@ Open `airline_assistant.ipynb` in VS Code or Jupyter and run all cells. Gradio w
 
 ## Author
 
-[Marcela](https://github.com/marcedl)
+[Marcela De Leon](https://github.com/marcedl)
